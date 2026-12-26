@@ -30,7 +30,7 @@ body:
     attributes:
       label: Version of Eden
       description: It's under the logo in Eden's window.
-      placeholder: 0.7.2
+      placeholder: 0.8.0
     validations:
       required: true
   - type: input

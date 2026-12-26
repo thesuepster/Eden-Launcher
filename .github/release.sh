@@ -1,6 +1,6 @@
 #!/bin/bash
-# Puts the version on top of CHANGELOG.md on this repository's Releases page, with the files that
-# Eden's site has for it.
+# Puts the version on top of CHANGELOG.md on this repository's Releases page, with the source of its
+# runtime. Eden itself is only installed with install.sh from the site.
 set -euo pipefail
 site="${EDEN_SITE:-https://eden.suep.org}"
 
@@ -22,14 +22,10 @@ if [ "$live" != "$version" ]; then
     exit 1
 fi
 
-app=$(jq -r .file "$work/latest.json")
 runtime=$(jq -r .runtime_file "$work/latest.json")
 source=${runtime%-x86_64.tar.zst}-source.tar.gz
-get "$app"
 get "$source"
-echo "$(jq -r .sha256 "$work/latest.json")  $work/$app" | sha256sum --check --quiet
 tar -tzf "$work/$source" >/dev/null
-(cd "$work" && sha256sum "$app" "$source" >SHA256SUMS.txt)
 
 # The part of CHANGELOG.md about this version, without its heading and date.
 changes=$(awk -v heading="## $version" '$0 == heading {on = 1; next} /^## / {on = 0} on' CHANGELOG.md |
@@ -37,10 +33,10 @@ changes=$(awk -v heading="## $version" '$0 == heading {on = 1; next} /^## / {on 
 {
     echo "$changes"
     echo
-    echo "If you have Eden already, it updates itself. To install it, run \`curl -fsSL $site/install.sh | sh\`, or download \`$app\` below."
+    echo "If you have Eden already, it updates itself. To install it, run \`curl -fsSL $site/install.sh | sh\` in a terminal."
     echo
     echo "\`$source\` is the source code of Eden's runtime (GPL 3.0). You don't need it to play."
 } >"$work/notes.md"
 
-gh release create "$tag" "$work/$app" "$work/$source" "$work/SHA256SUMS.txt" \
+gh release create "$tag" "$work/$source" \
     --title "Eden Launcher $version" --notes-file "$work/notes.md"

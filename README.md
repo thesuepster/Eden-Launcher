@@ -1,6 +1,6 @@
 <h1><img src="images/banner.webp" alt="Eden Launcher: Roblox and Roblox Studio on Linux" width="100%"></h1>
 
-Eden Launcher runs Roblox and Roblox Studio on Linux. You can give it your own look, change settings in the middle of a game, and add mods and plugins. It updates itself.
+Eden Launcher runs Roblox and Roblox Studio on Linux. You can pick the server you join, change settings in the middle of a game, give Eden your own look, and add mods and plugins. It's free, and it updates itself.
 
 To install it, paste this in a terminal:
 
@@ -10,7 +10,7 @@ curl -fsSL https://eden.suep.org/install.sh | sh
 
 Then press **Download Roblox** in Eden's window.
 
-[Website](https://eden.suep.org) · [Downloads](../../releases/latest) · [What changed](CHANGELOG.md) · [Report a problem](../../issues/new/choose)
+[Website](https://eden.suep.org) · [What changed](CHANGELOG.md) · [Report a problem](../../issues/new/choose)
 
 <img src="images/home.webp" alt="Eden's window in its forest theme, with a list of pages on the left and the Play and Studio buttons below it" width="100%">
 
@@ -19,9 +19,19 @@ Then press **Download Roblox** in Eden's window.
 - **Play from the website.** When you press Play on Roblox's website, the game opens through Eden. You can also join recent games and favorites from Eden itself.
 - **Build in Studio.** Roblox Studio has its own button, right under Play.
 - **Set up graphics.** Choose Vulkan or OpenGL, a frame rate limit or none, resolution, anti-aliasing and sharpening. Each game can have its own settings.
+- **Show your game on Discord.** Friends can see which game you're in, for how long and, on public servers, how many people play. You can add a Join button too. It's all off until you turn it on.
+- **Use a proxy.** Roblox can use your system's proxy or your own, and trust your own certificates. Games still talk to their servers directly.
 - **Change Roblox's skies, sounds, cursors and fonts.** Only you see and hear them, and Roblox's own files come back when you turn a mod off.
 - **Run plugins.** Eden can start other programs along with Roblox, each with only the permissions you give it.
 - **Skip the launcher.** Opening Eden can start Roblox right away, and Roblox and Studio can have their own entries in your app menu.
+
+### Pick your server
+
+See a game's public servers, how many people play on them and where they are, and join the one you want. Eden also keeps the public servers you've played on, so you can go back to them.
+
+<img src="images/servers.webp" alt="The servers of a game in Eden: places with their number of servers on the left, and servers with a Join button on the right" width="100%">
+
+The servers in this picture are made up. In Eden, the places are [Powered by RoValra](https://rovalra.com).
 
 ### Settings without leaving the game
 
@@ -63,17 +73,9 @@ Windows and macOS aren't supported. They may be considered once everything plann
 
 **What Eden runs.** Roblox has no Linux version, so Eden downloads Roblox's own Mac app from Roblox and starts it in a runtime built for Linux.
 
-**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and its full source is in [each release](../../releases/latest). Eden's own source code isn't public.
+**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and its full source is in [each release](../../releases/latest). Eden itself is free, but its source code isn't public.
 
 **Macros and Anti-AFK.** Some games ban for them. Both are off until you agree to use them at your own risk.
-
-## Install it without the command
-
-1. Download the file that ends in `.AppImage` from the [latest release](../../releases/latest).
-2. Make it executable: `chmod +x Eden-Launcher-*.AppImage`
-3. Open it, and press **Add to app menu**.
-
-`SHA256SUMS.txt` in the same release has the checksums.
 
 ## Remove it
 
