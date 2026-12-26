@@ -1,0 +1,64 @@
+name: Something doesn't work
+description: Eden, Roblox or Studio crashes, looks wrong or does something you didn't expect
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read what you write here. Leave out passwords, sign-in links and codes, and don't attach whole log files, because those can have private things in them.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Say what you did, what you expected, and what Eden did instead. If you saw an error message, copy it here. Pictures help too.
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: What is it about?
+      options:
+        - Installing or updating Eden
+        - Eden's own window
+        - Roblox
+        - Roblox Studio
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: Does it happen every time?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Eden
+      description: It's under the logo in Eden's window. If the window doesn't open, run "~/.local/bin/eden-launcher --version" in a terminal.
+      placeholder: 0.7.2
+    validations:
+      required: true
+  - type: input
+    id: distro
+    attributes:
+      label: Distro and version
+      placeholder: Fedora 43
+    validations:
+      required: true
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop
+      description: If you know it, also say if you use Wayland or X11.
+      placeholder: KDE Plasma on Wayland
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card
+      description: For NVIDIA, add the driver's version if you know it.
+      placeholder: Radeon RX 7600

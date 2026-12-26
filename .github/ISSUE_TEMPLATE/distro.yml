@@ -1,0 +1,45 @@
+name: How Eden runs on my distro
+description: Tell us if Eden works on your system, also when everything went fine
+labels: [distro]
+title: "Eden on "
+body:
+  - type: input
+    id: distro
+    attributes:
+      label: Distro and version
+      placeholder: Linux Mint 22
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What worked?
+      description: Leave a box empty if it didn't work or you didn't try it.
+      options:
+        - label: Installing Eden
+        - label: Playing a game in Roblox
+        - label: Opening a place in Roblox Studio
+        - label: Joining a game from Roblox's website
+  - type: textarea
+    id: notes
+    attributes:
+      label: Was anything wrong, or did you have to do something extra?
+      description: Everyone can read this, so leave out passwords, sign-in links and codes.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Eden
+      description: It's under the logo in Eden's window.
+      placeholder: 0.7.2
+    validations:
+      required: true
+  - type: input
+    id: desktop
+    attributes:
+      label: Desktop
+      placeholder: Cinnamon on X11
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card
+      placeholder: Intel UHD 620
