@@ -2,6 +2,17 @@
 
 Eden updates itself, so you get the newest version the next time you start it. These are the Stable versions.
 
+## 0.8.0
+
+December 26, 2026
+
+- Pick the server you join. The servers icon on a game lists its public servers, with how many people play and where they are, and Join opens the one you picked. If it has closed by then, Eden brings you back to the list. The places are [Powered by RoValra](https://rovalra.com).
+- The new Servers tab keeps the public servers you've played on, so you can go back to them.
+- Discord can show the game you're in, for how long and, on public servers, how many people play. A Join button is there if you want one. Studio shows too, without the name of your place. All of this is off until you turn it on, on the new Discord page.
+- New Network page: Roblox can use your system's proxy or your own, and trust your own certificates. Games still talk to their servers directly.
+- Eden doesn't open Roblox or Studio by itself anymore after downloading, updating or repairing them. If you're joining a game, it still updates Roblox and then goes straight in.
+- Controls you reach with the keyboard scroll into view, and links are easier to read on light panels.
+
 ## 0.7.2
 
 December 25, 2026
