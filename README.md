@@ -73,7 +73,7 @@ Windows and macOS aren't supported. They may be considered once everything plann
 
 **What Eden runs.** Roblox has no Linux version, so Eden downloads Roblox's own Mac app from Roblox and starts it in a runtime built for Linux.
 
-**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and its full source is in [each release](../../releases/latest). Eden itself is free, but its source code isn't public.
+**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and you can download its full source at the bottom of [eden.suep.org](https://eden.suep.org/#source). Eden itself is free, but its source code isn't public.
 
 **Macros and Anti-AFK.** Some games ban for them. Both are off until you agree to use them at your own risk.
 
