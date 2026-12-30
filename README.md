@@ -17,21 +17,30 @@ Then press **Download Roblox** in Eden's window.
 ## What you can do with it
 
 - **Play from the website.** When you press Play on Roblox's website, the game opens through Eden. You can also join recent games and favorites from Eden itself.
-- **Build in Studio.** Roblox Studio has its own button, right under Play.
 - **Set up graphics.** Choose Vulkan or OpenGL, a frame rate limit or none, resolution, anti-aliasing and sharpening. Each game can have its own settings.
+- **Pick your own hotkeys.** Hide the overlays, limit the frame rate, mute Roblox, join again or close it with a key.
 - **Show your game on Discord.** Friends can see which game you're in, for how long and, on public servers, how many people play. You can add a Join button too. It's all off until you turn it on.
 - **Use a proxy.** Roblox can use your system's proxy or your own, and trust your own certificates. Games still talk to their servers directly.
 - **Change Roblox's skies, sounds, cursors and fonts.** Only you see and hear them, and Roblox's own files come back when you turn a mod off.
 - **Run plugins.** Eden can start other programs along with Roblox, each with only the permissions you give it.
+- **Keep a backup.** One file holds your settings, games, themes, mods and plugins, but never a sign-in. Eden also saves a small one each day.
 - **Skip the launcher.** Opening Eden can start Roblox right away, and Roblox and Studio can have their own entries in your app menu.
 
 ### Pick your server
 
-See a game's public servers, how many people play on them and where they are, and join the one you want. Eden also keeps the public servers you've played on, so you can go back to them.
+See a game's public servers, how many people play on them and where they are, and join the one you want. Eden also keeps the public servers you've played on and checks which ones still run, so you can go back to them.
 
 <img src="images/servers.webp" alt="The servers of a game in Eden: places with their number of servers on the left, and servers with a Join button on the right" width="100%">
 
 The servers in this picture are made up. In Eden, the places are [Powered by RoValra](https://rovalra.com).
+
+### Build in Roblox Studio
+
+Studio has its own button right under Play, and a page of its own. Open your places from there, get back what Studio saved by itself, and add plugins.
+
+<img src="images/studio.webp" alt="The Studio page in Eden, with places that were opened lately, one that Studio saved by itself, and a plugin" width="100%">
+
+You can also connect the Claude app or Claude Code to Studio on this page. Claude can then read and change every place you can open, so it's off until you turn it on.
 
 ### Settings without leaving the game
 
@@ -39,9 +48,21 @@ Press <kbd>Alt</kbd> + <kbd>E</kbd> while you play and Eden opens on top. It can
 
 <img src="images/in-game.webp" alt="Eden's small window for use during a game, on the page where you turn on the frame rate and ping" width="100%">
 
+### When something goes wrong
+
+Before Roblox starts, Eden looks for what could stop it, such as little free graphics memory, a full disk, a broken graphics driver or trouble at Roblox. You can always play anyway, or turn the check off.
+
+If Roblox or Studio crashes, Eden tells you why if it can find out, and what helps.
+
+<img src="images/crash.webp" alt="A message in Eden: Roblox ran out of graphics memory. It names the program that uses the most, and has a button to the Graphics page" width="100%">
+
+This crash is made up for the picture.
+
+Error 262 right when you join probably means that the server runs another version of Roblox than you. If Roblox has another version for you, Eden offers to change to it and join again.
+
 ### Themes
 
-Eden comes with nine themes, one of them for Christmas. You can change the colors, background and corners yourself, or write your own CSS, and share the result as a file.
+Eden comes with nine themes, one of them for Christmas, and its icon changes with them. You can change the colors, background and corners yourself, or write your own CSS, and share the result as a file.
 
 <p>
 <img src="images/fireflies.webp" alt="The Fireflies theme: a lone tree at dusk" width="49%">

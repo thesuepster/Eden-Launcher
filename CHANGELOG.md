@@ -2,6 +2,23 @@
 
 Eden updates itself, so you get the newest version the next time you start it. These are the Stable versions.
 
+## 0.9.0
+
+December 30, 2026
+
+- Eden looks for problems before Roblox starts: little free graphics memory (and which program is using it), little memory or disk space, a graphics driver that doesn't work or needs a restart, no internet connection, or trouble at Roblox. You can always press Play anyway, and the Starting page has a switch to turn the check off.
+- When Roblox or Studio crashes, Eden tells you why, if it can tell, and what helps. The System page lists the last crashes.
+- Back up your settings, games, themes, mods and plugins to one file, and restore them on the System page. Sign-ins and your proxy's login are never in it. Eden also keeps a small backup of its own each day.
+- New Studio page: open your places, get back what Studio saved by itself, and add or remove plugins for Studio. You can also let Eden open .rbxl and .rbxlx files from your file manager.
+- Claude can work in Roblox Studio, through the Claude app or Claude Code. Both are off until you connect them on the Studio page. Once connected, Claude can read and change every place that you can open.
+- Switching accounts in Studio leaves one window open instead of two, and Studio opens with the account you switched to the next time. The second title bar above Studio is gone. Its window buttons are now at the end of the row with the menus, and you can drag the window by that row.
+- Hotkeys for the overlays, a frame-rate limit, mute, joining again and closing Roblox. Choose the keys on the Controls page. None are set at first.
+- If a server ends your join right away with error 262 and Roblox has another version for you, Eden offers to change to it and join again.
+- Eden's icon follows your theme in the taskbar, the app menu and next to the clock. With some desktops, the taskbar only changes once you open Eden again.
+- The Servers tab checks a game's 500 fullest public servers instead of 100, so it can tell more often if a server you played on is still running.
+
+This update downloads a new runtime once, about 140 MB.
+
 ## 0.8.0
 
 December 26, 2026
