@@ -2,6 +2,19 @@
 
 Eden updates itself, so you get the newest version the next time you start it. These are the Stable versions.
 
+## 1.0.0
+
+December 31, 2026
+
+- Names of games and people show in every language, such as Japanese and Arabic. Eden takes the letters from the fonts on your computer.
+- Downloads go on when you close Eden's window. You get a message when they're done, and if you open Eden before that, you see how far they are. "Quit Eden" next to the clock stops them.
+- Eden shows how much of a download is done, right above Play. If the connection is lost, the download stops and says so instead of waiting forever.
+- Eden's own updates use the proxy and the certificates from the Network page too.
+- A new theme, Lavender, with an icon in its colors.
+- Eden's logo on Discord follows your theme too. For colors of your own, it's the closest one of Eden's.
+- Roblox doesn't allow launchers to change its files or to play for you. So everything in Eden that does is off now until you read a warning and accept the risk, even if you used it before. For mods, fonts, cursors, character sounds and colored icons, that's on the Mods page. For macros and Anti-AFK, it's on the Plugins page. Eden keeps what you chose.
+- A What's new page lists what changed. It's on the System page, and Eden offers it after an update.
+
 ## 0.9.0
 
 December 30, 2026

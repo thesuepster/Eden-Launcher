@@ -19,9 +19,9 @@ Then press **Download Roblox** in Eden's window.
 - **Play from the website.** When you press Play on Roblox's website, the game opens through Eden. You can also join recent games and favorites from Eden itself.
 - **Set up graphics.** Choose Vulkan or OpenGL, a frame rate limit or none, resolution, anti-aliasing and sharpening. Each game can have its own settings.
 - **Pick your own hotkeys.** Hide the overlays, limit the frame rate, mute Roblox, join again or close it with a key.
-- **Show your game on Discord.** Friends can see which game you're in, for how long and, on public servers, how many people play. You can add a Join button too. It's all off until you turn it on.
+- **Show your game on Discord.** Friends can see which game you're in, for how long and, on public servers, how many people play. Eden's logo there follows your theme, and you can add a Join button. It's all off until you turn it on.
 - **Use a proxy.** Roblox can use your system's proxy or your own, and trust your own certificates. Games still talk to their servers directly.
-- **Change Roblox's skies, sounds, cursors and fonts.** Only you see and hear them, and Roblox's own files come back when you turn a mod off.
+- **Change Roblox's skies, sounds, cursors and fonts.** Only you see and hear them, and Roblox's own files come back when you turn a mod off. Roblox doesn't allow this, so read [the warning](#before-you-install) first.
 - **Run plugins.** Eden can start other programs along with Roblox, each with only the permissions you give it.
 - **Keep a backup.** One file holds your settings, games, themes, mods and plugins, but never a sign-in. Eden also saves a small one each day.
 - **Skip the launcher.** Opening Eden can start Roblox right away, and Roblox and Studio can have their own entries in your app menu.
@@ -62,12 +62,12 @@ Error 262 right when you join probably means that the server runs another versio
 
 ### Themes
 
-Eden comes with nine themes, one of them for Christmas, and its icon changes with them. You can change the colors, background and corners yourself, or write your own CSS, and share the result as a file.
+Eden comes with ten themes, one of them for Christmas, and its icon changes with them. You can change the colors, background and corners yourself, or write your own CSS, and share the result as a file.
 
 <p>
 <img src="images/fireflies.webp" alt="The Fireflies theme: a lone tree at dusk" width="49%">
 <img src="images/tide.webp" alt="The Tide theme" width="49%">
-<img src="images/autumn.webp" alt="The Autumn theme" width="49%">
+<img src="images/lavender.webp" alt="The Lavender theme: purple hills with fireflies" width="49%">
 <img src="images/birch.webp" alt="The Birch theme: light green hills in mist" width="49%">
 </p>
 
@@ -96,7 +96,7 @@ Windows and macOS aren't supported. They may be considered once everything plann
 
 **What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and you can download its full source at the bottom of [eden.suep.org](https://eden.suep.org/#source). Eden itself is free, but its source code isn't public.
 
-**Macros and Anti-AFK.** Some games ban for them. Both are off until you agree to use them at your own risk.
+**Mods, macros and Anti-AFK.** Roblox [doesn't allow](https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773) launchers to change its files or to play for you, and could act against your account for it. Games can ban for macros too. All of this is off until you read a warning in Eden and accept the risk.
 
 ## Remove it
 
