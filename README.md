@@ -5,12 +5,12 @@ Eden Launcher runs Roblox and Roblox Studio on Linux. You can pick the server yo
 To install it, paste this in a terminal:
 
 ```sh
-curl -fsSL https://eden.suep.org/install.sh | sh
+curl -fsSL https://edenstrap.com/install.sh | sh
 ```
 
 Then press **Download Roblox** in Eden's window.
 
-[Website](https://eden.suep.org) · [What changed](CHANGELOG.md) · [Report a problem](../../issues/new/choose)
+[Website](https://www.edenstrap.com) · [What changed](CHANGELOG.md) · [Report a problem](../../issues/new/choose)
 
 <img src="images/home.webp" alt="Eden's window in its forest theme, with a list of pages on the left and the Play and Studio buttons below it" width="100%">
 
@@ -80,7 +80,7 @@ Eden needs a 64-bit Intel or AMD computer, and Linux with glibc 2.28 or newer. M
 | By hand, with Roblox running | openSUSE Tumbleweed |
 | By a script that installs and updates Eden, but doesn't start Roblox | Arch Linux, Debian 10 and 12, Fedora, Rocky Linux 9, Ubuntu 24.04 |
 
-Many others should work, but nobody has tested them yet. The [website](https://eden.suep.org/#systems) has the whole list. If you use one of them, [tell us how it went](../../issues/new?template=distro.yml).
+Many others should work, but nobody has tested them yet. The [website](https://www.edenstrap.com/#systems) has the whole list. If you use one of them, [tell us how it went](../../issues/new?template=distro.yml).
 
 Eden doesn't run on ARM computers such as a Raspberry Pi, on 32-bit systems, or on Alpine and other systems with musl. NixOS may need extra setup.
 
@@ -90,11 +90,11 @@ Windows and macOS aren't supported. They may be considered once everything plann
 
 **Roblox doesn't support Linux.** An update from Roblox can break Eden until Eden is updated too.
 
-**What the install command does.** It downloads Eden's AppImage, checks it, puts it in `~/.local/share/eden-launcher`, and adds it to your app menu. It doesn't need sudo. You can [read the script](https://eden.suep.org/install.sh) first.
+**What the install command does.** It downloads Eden's AppImage, checks it, puts it in `~/.local/share/eden-launcher`, and adds it to your app menu. It doesn't need sudo. You can [read the script](https://www.edenstrap.com/install.sh) first.
 
 **What Eden runs.** Roblox has no Linux version, so Eden downloads Roblox's own Mac app from Roblox and starts it in a runtime built for Linux.
 
-**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and you can download its full source at the bottom of [eden.suep.org](https://eden.suep.org/#source). Eden itself is free, but its source code isn't public.
+**What's open source.** The runtime is. It's based on [Rosemary](https://github.com/microlift/rosemary) under the GPL 3.0, and you can download its full source at the bottom of [edenstrap.com](https://www.edenstrap.com/#source). Eden itself is free, but its source code isn't public.
 
 **Mods, macros and Anti-AFK.** Roblox [doesn't allow](https://devforum.roblox.com/t/a-reminder-about-third-party-apps-launchers-and-extensions/5027773) launchers to change its files or to play for you, and could act against your account for it. Games can ban for macros too. All of this is off until you read a warning in Eden and accept the risk.
 
