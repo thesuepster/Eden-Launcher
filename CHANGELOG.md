@@ -2,6 +2,12 @@
 
 Eden updates itself, so you get the newest version the next time you start it. These are the Stable versions.
 
+## 1.1.1
+
+January 1, 2027
+
+- The Plugins tab in the window that opens during a game no longer cuts off the "Turn all of this off" button and the Anti-AFK switch on the right.
+
 ## 1.1.0
 
 January 1, 2027
