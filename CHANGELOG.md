@@ -2,6 +2,21 @@
 
 Eden updates itself, so you get the newest version the next time you start it. These are the Stable versions.
 
+## 1.1.0
+
+January 1, 2027
+
+- Eden's website and downloads moved to edenstrap.com.
+- Write your own plugins. "New plugin" on the Plugins page opens an editor for Python, with examples to start from, a Run button, a log that shows mistakes, and buttons that pretend you joined a game or pressed a key. Your plugin can put text over Roblox, set timers, play sounds, keep notes and post to a Discord channel. It gets the same permissions as any plugin, and nothing goes into Roblox.
+- Watch videos while you play. On KDE Plasma 6, a video that you pop out of your browser now stays on top of Roblox, also in fullscreen. It's on by default, and the switch is on the Overlays page.
+- Music: the window that opens during a game has a new Music tab with the song from Spotify or another player, and buttons to pause and skip. You don't sign in to anything.
+- Lyrics, if you turn them on. Eden looks them up on lrclib.net, which learns the song's name, artist, album and length. The line that's being sung can show over the game.
+- A music panel over Roblox, on KDE Plasma 6. While music plays, a small window shows the song, buttons to pause and skip, and the words if lyrics are on. Drag it where you like, and it opens there the next time. It's on by default. Its close button hides it until Roblox starts again, and the switch is on the Overlays page.
+- Eden can show each new song's name over the game, and there are new hotkeys to play or pause, and to go to the next or previous song.
+- Studio: dialogs such as Save to Roblox can be clicked again, and the mouse changes over their buttons.
+- Claude's connection to Studio no longer makes your system report that the runtime crashed when you play Roblox later. If the connection from an older Eden is still running, Eden ends it before Roblox starts, and says so.
+- Eden says why Studio crashed. Before, Studio could just be gone, without a word, because its own crash reporter kept Eden from seeing what happened. This needs a system with systemd, as most have.
+
 ## 1.0.0
 
 December 31, 2026
